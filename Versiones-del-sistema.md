@@ -1,1 +1,1 @@
-# Version 1.0
+Aqui podremos visualizar las distintas etapas o versiones de el proyecto
