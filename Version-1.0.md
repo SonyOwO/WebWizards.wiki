@@ -1,4 +1,3 @@
-# Version 1.0
 ### Descripción
 La versión 1.0 marca el primer hito importante en el desarrollo de WebWizards. En esta versión, hemos completado el desarrollo de dos historias clave que establecen las bases para el funcionamiento del sistema:
 
